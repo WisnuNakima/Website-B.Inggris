@@ -163,25 +163,32 @@ a {
 .hero-container {
     max-width: 1200px;
     margin: 0 auto;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 3rem;
+    display: flex;
+    justify-content: center;
     align-items: center;
     position: relative;
     z-index: 1;
+    min-height: 400px;
+}
+
+.hero-content {
+    max-width: 800px;
+    text-align: center;
 }
 
 .hero-content h1 {
-    font-size: 3.5rem;
+    font-size: 4.5rem;
     font-weight: 800;
-    margin-bottom: 1rem;
+    margin-bottom: 2rem;
     color: var(--accent-yellow);
+    line-height: 1.1;
 }
 
 .hero-content p {
-    font-size: 1.2rem;
-    margin-bottom: 2rem;
+    font-size: 1.4rem;
+    margin-bottom: 0;
     opacity: 0.95;
+    line-height: 1.6;
 }
 
 .hero-illustration {
@@ -643,12 +650,15 @@ a {
 ======================================== */
 @media (max-width: 968px) {
     .hero-container {
-        grid-template-columns: 1fr;
-        text-align: center;
+        min-height: 350px;
     }
 
     .hero-content h1 {
-        font-size: 2.5rem;
+        font-size: 3.5rem;
+    }
+
+    .hero-content p {
+        font-size: 1.2rem;
     }
 
     .requirements-grid {
@@ -683,6 +693,14 @@ a {
         display: flex;
     }
 
+    .hero-content h1 {
+        font-size: 2.8rem;
+    }
+
+    .hero-content p {
+        font-size: 1.1rem;
+    }
+
     .section-title {
         font-size: 2rem;
     }
@@ -700,5 +718,19 @@ a {
 
     .section {
         padding: 3rem 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+
+    .hero-container {
+        min-height: 300px;
     }
 }
