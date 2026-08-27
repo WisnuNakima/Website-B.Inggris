@@ -1,0 +1,704 @@
+/* ========================================
+   NEXACODE - WEBSITE STYLES
+   Modern, Responsive Design for Tech Company
+======================================== */
+
+/* ========================================
+   GLOBAL RESET & BASE STYLES
+======================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Color Palette */
+    --primary-navy: #3b4d87;
+    --primary-indigo: #4a5f9f;
+    --accent-yellow: #ffd966;
+    --accent-coral: #ff9999;
+    --white: #ffffff;
+    --light-gray: #f8f9fa;
+    --text-dark: #2c3e50;
+    --text-light: #6c757d;
+    
+    /* Typography */
+    --font-heading: 'Poppins', sans-serif;
+    --font-body: 'Inter', sans-serif;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--text-dark);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ========================================
+   HEADER / NAVIGATION
+======================================== */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: var(--white);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    z-index: 1000;
+    padding: 1rem 0;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--primary-navy);
+    letter-spacing: 1px;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    align-items: center;
+}
+
+.nav-link {
+    font-weight: 500;
+    color: var(--text-dark);
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--primary-indigo);
+}
+
+.btn-apply-nav {
+    background: var(--primary-navy);
+    color: var(--white);
+    padding: 0.7rem 1.5rem;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-apply-nav:hover {
+    background: var(--primary-navy);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(59, 77, 135, 0.6);
+}
+
+/* Mobile Menu Toggle */
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    width: 25px;
+    height: 3px;
+    background: var(--primary-navy);
+    border-radius: 3px;
+    transition: all 0.3s ease;
+}
+
+/* ========================================
+   HERO SECTION
+======================================== */
+.hero {
+    margin-top: 80px;
+    background: linear-gradient(135deg, var(--primary-navy) 0%, var(--primary-indigo) 100%);
+    color: var(--white);
+    padding: 5rem 2rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -10%;
+    width: 600px;
+    height: 600px;
+    background: rgba(255, 217, 102, 0.1);
+    border-radius: 50%;
+}
+
+.hero-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    color: var(--accent-yellow);
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    opacity: 0.95;
+}
+
+.hero-illustration {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-illustration svg {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+}
+
+/* ========================================
+   STICKY APPLY BUTTON
+======================================== */
+.btn-sticky {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: var(--primary-navy);
+    color: var(--white);
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 1rem;
+    z-index: 999;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-sticky:hover {
+    background: var(--primary-navy);
+    transform: scale(1.05);
+    box-shadow: 0 4px 20px rgba(59, 77, 135, 0.6);
+}
+
+/* ========================================
+   SECTION STYLES
+======================================== */
+.section {
+    padding: 5rem 2rem;
+}
+
+.section-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 1rem;
+    color: var(--primary-navy);
+}
+
+.section-subtitle {
+    text-align: center;
+    color: var(--text-light);
+    margin-bottom: 3rem;
+    font-size: 1.1rem;
+}
+
+/* ========================================
+   VIDEO AD SECTION
+======================================== */
+.video-ad {
+    background: var(--white);
+    position: relative;
+    overflow: hidden;
+}
+
+.video-caption {
+    text-align: center;
+    color: var(--text-light);
+    font-size: 1.1rem;
+    margin-bottom: 3rem;
+    font-style: italic;
+}
+
+.video-wrapper {
+    max-width: 1000px;
+    margin: 0 auto;
+    position: relative;
+    margin-bottom: 2.5rem;
+}
+
+.video-decoration {
+    position: absolute;
+    top: -40px;
+    left: -40px;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(255, 217, 102, 0.3) 0%, rgba(255, 217, 102, 0) 70%);
+    border-radius: 50%;
+    filter: blur(40px);
+    z-index: 0;
+    pointer-events: none;
+}
+
+.video-decoration::after {
+    content: '';
+    position: absolute;
+    bottom: -60px;
+    right: -60px;
+    width: 250px;
+    height: 250px;
+    background: radial-gradient(circle, rgba(255, 153, 153, 0.3) 0%, rgba(255, 153, 153, 0) 70%);
+    border-radius: 50%;
+    filter: blur(40px);
+}
+
+.video-player {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2.36 / 1;
+    border-radius: 16px;
+    box-shadow: 0 10px 40px rgba(59, 77, 135, 0.2);
+    display: block;
+    position: relative;
+    z-index: 1;
+    background: var(--text-dark);
+    object-fit: cover;
+}
+
+.video-cta {
+    text-align: center;
+}
+
+.video-cta p {
+    font-size: 1.2rem;
+    color: var(--text-dark);
+    margin-bottom: 1.5rem;
+    font-weight: 500;
+}
+
+.btn-apply-video {
+    background: var(--primary-navy);
+    color: var(--white);
+    padding: 1rem 3rem;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: var(--font-heading);
+}
+
+.btn-apply-video:hover {
+    background: var(--primary-indigo);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(59, 77, 135, 0.4);
+}
+
+/* Video Responsive Styles */
+@media (max-width: 768px) {
+    .video-wrapper {
+        padding: 0 1rem;
+    }
+    
+    .video-player {
+        border-radius: 12px;
+        box-shadow: 0 8px 30px rgba(59, 77, 135, 0.2);
+    }
+    
+    .video-decoration {
+        width: 200px;
+        height: 200px;
+        top: -20px;
+        left: -20px;
+    }
+    
+    .video-cta p {
+        font-size: 1.1rem;
+    }
+    
+    .btn-apply-video {
+        padding: 0.9rem 2.5rem;
+        font-size: 1rem;
+    }
+}
+
+/* ========================================
+   ABOUT US SECTION
+======================================== */
+.about {
+    background: var(--light-gray);
+}
+
+.about-content {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+/* ========================================
+   CAREERS SECTION
+======================================== */
+.careers {
+    background: var(--white);
+}
+
+.job-summary {
+    background: linear-gradient(135deg, var(--primary-navy) 0%, var(--primary-indigo) 100%);
+    color: var(--white);
+    padding: 2.5rem;
+    border-radius: 15px;
+    margin-bottom: 3rem;
+    text-align: center;
+}
+
+.job-summary h3 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+.job-summary p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+/* Key Responsibilities */
+.responsibilities {
+    margin-bottom: 3rem;
+}
+
+.responsibilities h3 {
+    font-size: 2rem;
+    color: var(--primary-navy);
+    margin-bottom: 1.5rem;
+}
+
+.responsibilities ul {
+    list-style: none;
+    display: grid;
+    gap: 1rem;
+}
+
+.responsibilities li {
+    padding-left: 2rem;
+    position: relative;
+    font-size: 1.05rem;
+}
+
+.responsibilities li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--accent-coral);
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+
+/* Requirements */
+.requirements {
+    margin-bottom: 3rem;
+}
+
+.requirements h3 {
+    font-size: 2rem;
+    color: var(--primary-navy);
+    margin-bottom: 2rem;
+}
+
+.requirements-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.requirement-card {
+    background: var(--light-gray);
+    padding: 2rem;
+    border-radius: 15px;
+    border-left: 5px solid var(--accent-coral);
+}
+
+.requirement-card h4 {
+    font-size: 1.4rem;
+    color: var(--primary-navy);
+    margin-bottom: 1rem;
+}
+
+.requirement-card ul {
+    list-style: none;
+}
+
+.requirement-card li {
+    padding: 0.5rem 0;
+    padding-left: 1.5rem;
+    position: relative;
+    font-size: 0.95rem;
+}
+
+.requirement-card li::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: var(--accent-coral);
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+/* Benefits */
+.benefits {
+    margin-bottom: 3rem;
+}
+
+.benefits h3 {
+    font-size: 2rem;
+    color: var(--primary-navy);
+    margin-bottom: 2rem;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.benefit-card {
+    background: var(--white);
+    border: 2px solid var(--light-gray);
+    padding: 1.8rem;
+    border-radius: 15px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.benefit-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(59, 77, 135, 0.15);
+    border-color: var(--accent-yellow);
+}
+
+.benefit-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.benefit-card h4 {
+    font-size: 1.2rem;
+    color: var(--primary-navy);
+    margin-bottom: 0.5rem;
+}
+
+.benefit-card p {
+    color: var(--text-light);
+    font-size: 0.95rem;
+}
+
+/* How to Apply */
+.how-to-apply {
+    background: linear-gradient(135deg, var(--primary-navy) 0%, var(--primary-indigo) 100%);
+    padding: 3rem;
+    border-radius: 15px;
+    margin-bottom: 2rem;
+}
+
+.how-to-apply h3 {
+    font-size: 2rem;
+    color: var(--white);
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.apply-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.apply-step {
+    text-align: center;
+}
+
+.step-number {
+    width: 50px;
+    height: 50px;
+    background: var(--accent-yellow);
+    color: var(--primary-navy);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin: 0 auto 1rem;
+}
+
+.apply-step p {
+    font-size: 0.95rem;
+    color: var(--white);
+    font-weight: 500;
+}
+
+.deadline-notice {
+    background: var(--primary-navy);
+    color: var(--white);
+    padding: 1.5rem;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+/* ========================================
+   FOOTER
+======================================== */
+.footer {
+    background: var(--primary-navy);
+    color: var(--white);
+    padding: 3rem 2rem 1.5rem;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footer-section h4 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+.footer-section p,
+.footer-section a {
+    font-size: 0.95rem;
+    opacity: 0.9;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.footer-section a:hover {
+    opacity: 1;
+    color: var(--accent-yellow);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    opacity: 0.8;
+    font-size: 0.9rem;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+@media (max-width: 968px) {
+    .hero-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .requirements-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .apply-steps {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-menu {
+        position: fixed;
+        top: 80px;
+        left: -100%;
+        width: 100%;
+        height: calc(100vh - 80px);
+        background: var(--white);
+        flex-direction: column;
+        justify-content: flex-start;
+        padding-top: 2rem;
+        transition: left 0.3s ease;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .nav-menu.active {
+        left: 0;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+
+    .btn-sticky {
+        bottom: 20px;
+        right: 20px;
+        padding: 0.8rem 1.5rem;
+        font-size: 0.9rem;
+    }
+
+    .hero {
+        padding: 3rem 1.5rem;
+    }
+
+    .section {
+        padding: 3rem 1.5rem;
+    }
+}

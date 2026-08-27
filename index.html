@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXACODE - We're Hiring: Web Developer</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========================================
+         HEADER / NAVIGATION
+    ======================================== -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="#home" class="logo">NEXACODE</a>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About Us</a></li>
+                <li><a href="#careers" class="nav-link">Careers</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#careers"><button class="btn-apply-nav">We're Hiring</button></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ========================================
+         HERO SECTION
+    ======================================== -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>We're Hiring:<br>Web Developer</h1>
+                <p>Join our fast-growing tech team and build innovative digital solutions that transform businesses across Southeast Asia.</p>
+            </div>
+            <div class="hero-illustration">
+                <!-- Flat Design Illustration -->
+                <svg viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Desk -->
+                    <rect x="50" y="280" width="400" height="15" fill="#2c3e50" rx="5"/>
+                    
+                    <!-- Monitor -->
+                    <rect x="150" y="160" width="200" height="120" fill="#34495e" rx="5"/>
+                    <rect x="160" y="170" width="180" height="100" fill="#3498db"/>
+                    
+                    <!-- Code lines on screen -->
+                    <line x1="170" y1="185" x2="250" y2="185" stroke="#fff" stroke-width="3"/>
+                    <line x1="180" y1="200" x2="280" y2="200" stroke="#ffd966" stroke-width="3"/>
+                    <line x1="180" y1="215" x2="260" y2="215" stroke="#ff9999" stroke-width="3"/>
+                    <line x1="170" y1="230" x2="290" y2="230" stroke="#fff" stroke-width="3"/>
+                    <line x1="180" y1="245" x2="240" y2="245" stroke="#ffd966" stroke-width="3"/>
+                    
+                    <!-- Monitor stand -->
+                    <rect x="230" y="280" width="40" height="20" fill="#34495e"/>
+                    
+                    <!-- Person -->
+                    <!-- Head -->
+                    <circle cx="320" cy="230" r="25" fill="#ffdbac"/>
+                    <!-- Hair -->
+                    <path d="M 295 220 Q 295 200 320 200 Q 345 200 345 220 Z" fill="#2c3e50"/>
+                    <!-- Body -->
+                    <rect x="295" y="255" width="50" height="70" fill="#3498db" rx="10"/>
+                    <!-- Arms -->
+                    <rect x="270" y="260" width="25" height="12" fill="#3498db" rx="5"/>
+                    <rect x="345" y="260" width="25" height="12" fill="#3498db" rx="5"/>
+                    
+                    <!-- Coffee cup -->
+                    <rect x="370" y="250" width="30" height="35" fill="#ff9999" rx="3"/>
+                    <ellipse cx="385" cy="250" rx="15" ry="5" fill="#ff7777"/>
+                    <path d="M 400 260 Q 415 260 415 270 Q 415 280 400 280" fill="none" stroke="#ff7777" stroke-width="3"/>
+                    
+                    <!-- Gears decoration -->
+                    <circle cx="420" cy="140" r="20" fill="#ffd966" opacity="0.7"/>
+                    <circle cx="420" cy="140" r="12" fill="none" stroke="#3b4d87" stroke-width="2"/>
+                    
+                    <circle cx="80" cy="180" r="15" fill="#ff9999" opacity="0.7"/>
+                    <circle cx="80" cy="180" r="9" fill="none" stroke="#3b4d87" stroke-width="2"/>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         VIDEO AD SECTION
+    ======================================== -->
+    <section class="section video-ad" id="video">
+        <div class="section-container">
+            <h2 class="section-title">See What It's Like to Join NEXACODE</h2>
+            <p class="video-caption">A quick look at what we're looking for in our next Web Developer</p>
+            
+            <div class="video-wrapper">
+                <div class="video-decoration"></div>
+                <video class="video-player" controls muted loop playsinline poster="video-thumbnail.jpg" id="jobVideo">
+                    <source src="WhatsApp Video 2026-08-26 at 11.19.31 PM.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            
+            <div class="video-cta">
+                <p>Ready to be part of our innovative team?</p>
+                <a href="#careers">
+                    <button class="btn-apply-video">Apply Now</button>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         ABOUT US SECTION
+    ======================================== -->
+    <section class="section about" id="about">
+        <div class="section-container">
+            <h2 class="section-title">Company Profile</h2>
+            <div class="about-content">
+                <p>
+                    <strong>NEXACODE</strong> is a technology company specializing in website and web application development 
+                    to help businesses grow through digital transformation. Established in <strong>2019</strong>, we have successfully 
+                    completed over <strong>100 projects</strong> for clients in the <strong>e-commerce, education, and finance sectors</strong> 
+                    across Southeast Asia.
+                </p>
+                <p style="margin-top: 1.5rem;">
+                    Our vision is to become a trusted technology partner for companies aiming to thrive in the digital era, 
+                    supported by a collaborative and innovative team of developers, designers, and project managers.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         CAREERS SECTION
+    ======================================== -->
+    <section class="section careers" id="careers">
+        <div class="section-container">
+            <h2 class="section-title">Job Vacancy: Web Developer</h2>
+
+            <!-- Job Summary -->
+            <div class="job-summary">
+                <h3>Join Our Product Development Team</h3>
+                <p>
+                    We are looking for a Web Developer to join our product development team to design, build, and maintain 
+                    high-quality websites and web applications. This position will work closely with the UI/UX design team 
+                    and project managers to complete client projects from planning through launch. This role is essential, 
+                    as the websites we develop serve as the main digital presence for our clients' businesses. The selected 
+                    candidate will have the opportunity to work on major projects and learn directly from senior developers.
+                </p>
+            </div>
+
+            <!-- Key Responsibilities -->
+            <div class="responsibilities">
+                <h3>Key Responsibilities</h3>
+                <ul>
+                    <li>Design, build, and update responsive websites and web applications across multiple devices (desktop, tablet, mobile)</li>
+                    <li>Turn UI/UX designs into functional, user-friendly code</li>
+                    <li>Produce clean, efficient, and well-documented front-end and back-end code for easy maintenance</li>
+                    <li>Identify and fix technical bugs to ensure optimal website performance</li>
+                    <li>Coordinate with product managers and other teams to ensure projects are delivered on schedule</li>
+                    <li>Keep up with the latest web technologies and apply industry best practices</li>
+                </ul>
+            </div>
+
+            <!-- Requirements -->
+            <div class="requirements">
+                <h3>Requirements</h3>
+                <div class="requirements-grid">
+                    <!-- Technical Skills -->
+                    <div class="requirement-card">
+                        <h4>Technical Skills & Knowledge</h4>
+                        <ul>
+                            <li>Proficient in HTML, CSS, and JavaScript as the foundation of web development</li>
+                            <li>Experienced with at least one modern framework (React, Vue, or Angular)</li>
+                            <li>Familiar with back-end development (Node.js, PHP, or Python) and databases (MySQL/MongoDB)</li>
+                            <li>Understanding of version control (Git/GitHub) for organized teamwork</li>
+                            <li>Basic knowledge of web security principles</li>
+                            <li>Bachelor's degree in Computer Science, Information Systems, or a related field (fresh graduates with a strong portfolio are welcome)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Soft Skills -->
+                    <div class="requirement-card">
+                        <h4>Soft Skills, Attitude & Personal Qualities</h4>
+                        <ul>
+                            <li>Strong problem-solving and analytical thinking skills</li>
+                            <li>Good communication skills and ability to work in a team</li>
+                            <li>Attention to detail in every task</li>
+                            <li>Able to work efficiently under tight deadlines</li>
+                            <li>High enthusiasm for learning and adapting to new technologies</li>
+                            <li>Creative, proactive, and responsible for the quality of their work</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Benefits -->
+            <div class="benefits">
+                <h3>What We Offer</h3>
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <div class="benefit-icon"></div>
+                        <h4>Competitive Salary</h4>
+                        <p>Plus performance-based bonuses</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon"></div>
+                        <h4>Health Insurance</h4>
+                        <p>BPJS Kesehatan plus additional private insurance</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon"></div>
+                        <h4>Flexible Working Hours</h4>
+                        <p>Hybrid work system (WFO & WFH)</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon"></div>
+                        <h4>Career Training & Development</h4>
+                        <p>Ongoing training programs to enhance skills</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon"></div>
+                        <h4>Positive Work Environment</h4>
+                        <p>A supportive, collaborative, and innovative team</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- How to Apply -->
+            <div class="how-to-apply">
+                <h3>How to Apply</h3>
+                <div class="apply-steps">
+                    <div class="apply-step">
+                        <div class="step-number">1</div>
+                        <p>Send your CV and portfolio to:<br><strong>careers@nexacode.com</strong></p>
+                    </div>
+                    <div class="apply-step">
+                        <div class="step-number">2</div>
+                        <p>Use the email subject:<br><strong>"Application – Web Developer – [Your Name]"</strong></p>
+                    </div>
+                    <div class="apply-step">
+                        <div class="step-number">3</div>
+                        <p>Include a brief cover letter explaining your motivation and relevant experience</p>
+                    </div>
+                    <div class="apply-step">
+                        <div class="step-number">4</div>
+                        <p>Application deadline:<br><strong>August 31, 2026</strong></p>
+                    </div>
+                    <div class="apply-step">
+                        <div class="step-number">5</div>
+                        <p>Shortlisted candidates will be contacted for an interview within one week after the deadline</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="deadline-notice">
+                Application Deadline: August 31, 2026 | Don't miss this opportunity!
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         FOOTER
+    ======================================== -->
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>NEXACODE</h4>
+                <p>Building digital solutions that transform businesses across Southeast Asia.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>careers@nexacode.com</p>
+                <p>info@nexacode.com</p>
+                <p>+62 21 1234 5678</p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Office Address</h4>
+                <p>Jl. Letjen S. Parman Kav. 28<br>Podomoro City<br>Jakarta Barat 11470<br>Indonesia</p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#careers">Careers</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 NEXACODE. All rights reserved. | Built with passion for innovation.</p>
+        </div>
+    </footer>
+
+    <!-- Sticky Apply Button -->
+    <a href="#careers">
+        <button class="btn-sticky">Apply Now</button>
+    </a>
+
+    <!-- ========================================
+         JAVASCRIPT
+    ======================================== -->
+    <script>
+        // Mobile Menu Toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+        
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        });
+
+        // Smooth scroll already handled by CSS (scroll-behavior: smooth)
+        // But adding this for better browser support
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Hide sticky button when in careers section
+        const stickyBtn = document.querySelector('.btn-sticky');
+        const careersSection = document.getElementById('careers');
+        
+        window.addEventListener('scroll', () => {
+            const careersTop = careersSection.offsetTop;
+            const careersBottom = careersTop + careersSection.offsetHeight;
+            const scrollPos = window.scrollY + window.innerHeight;
+            
+            if (window.scrollY >= careersTop && scrollPos <= careersBottom + 200) {
+                stickyBtn.style.opacity = '0.3';
+            } else {
+                stickyBtn.style.opacity = '1';
+            }
+        });
+
+        // Video autoplay on scroll into view
+        const video = document.getElementById('jobVideo');
+        
+        if (video) {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.5 // Video starts playing when 50% is visible
+            };
+
+            const videoObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        // Video is in view - play it
+                        video.play().catch(error => {
+                            console.log('Autoplay prevented:', error);
+                        });
+                    } else {
+                        // Video is out of view - pause it
+                        video.pause();
+                    }
+                });
+            }, observerOptions);
+
+            videoObserver.observe(video);
+        }
+    </script>
+
+</body>
+</html>
